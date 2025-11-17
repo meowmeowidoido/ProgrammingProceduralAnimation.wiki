@@ -10,3 +10,10 @@ And apply it to the base position.
 
 I would also check for terrain as well using raycasts to check whether the characters feet are touching the terrain or ground or not to allow it do bend and tilt depending on the terrain.
 <img width="582" height="165" alt="image" src="https://github.com/user-attachments/assets/9476b064-aa11-4c9b-a35e-ffcd3e7db5df" />
+
+The final WIP result:
+<img width="666" height="375" alt="image" src="https://github.com/user-attachments/assets/3b353fc8-c1e9-4ccf-b245-63a6d6c526ef" />
+<img width="670" height="378" alt="image" src="https://github.com/user-attachments/assets/cf336cd7-9cc8-4527-9056-eb1033d5ae6c" />
+
+
+
