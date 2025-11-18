@@ -7,13 +7,16 @@ I have some work in progress images that show how the character  will move and I
 <img width="671" height="91" alt="image" src="https://github.com/user-attachments/assets/edf08282-8900-4122-83d3-6d3aacdff384" />
 
 <img width="604" height="331" alt="image" src="https://github.com/user-attachments/assets/4e9fa4b9-6046-481e-8dfa-abba7fba6924" />
+
 Code that props the hands of the character when they are in the climbing state
 
 <img width="338" height="391" alt="image" src="https://github.com/user-attachments/assets/c8ab6854-20d3-4eb8-9e4b-4fb68b175223" />
+
 Another issue I realized is that the characters head moving around moves the arms and hands around in an angle and awkward position
 
 
 For week, I need to rework and refine my milestone 2 tasks 
+
 <img width="503" height="117" alt="image" src="https://github.com/user-attachments/assets/0b6b59df-fde4-42ce-b014-f2a6a24cac59" />
 
 I have added two things that I should be doing to attempt to refine Milestone 2 and get me back on track
