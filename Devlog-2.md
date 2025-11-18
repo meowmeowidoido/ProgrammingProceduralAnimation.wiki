@@ -22,5 +22,6 @@ For week, I need to rework and refine my milestone 2 tasks
 I have added two things that I should be doing to attempt to refine Milestone 2 and get me back on track
 
 I had also changed the movement script to refine the camera relative movement and fixed a zigzaggy motion problem when moving around.
+
 ![Untitled video - Made with Clipchamp (30)](https://github.com/user-attachments/assets/d438e250-f751-44e0-a7bb-92354d77a917)
 
