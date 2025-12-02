@@ -1,0 +1,12 @@
+For my final milestone for my procedural animation, I decided to cutback on the tasks that I had set in milestone three and focus on attempting to make my milestone 1 and 2 tasks more fluid and presentable. However in attempting to do so I ran into a lot of different problems while trying to make this a better looking project. For my updates for milestone 1, I wanted to try and rework the overall stepping and walking animation of the character having it so the character actually picks up their feet when moving around.  
+
+<img width="552" height="197" alt="Screenshot 2025-12-01 221004" src="https://github.com/user-attachments/assets/f9dd40eb-8d47-47f5-ba85-9fb14786912f" />
+
+I tried doing this by reworking the way the raycast was detecting the floor, and making it so later on the character is moving by specific points laid on either behind or infront of them. However, I began getting unexpected results when trying to move the body of the character down, the character was not really bending their feet and I thought I had done something wrong with the overall binding of each part of the rig and the IK Two Constraints. 
+<img width="466" height="572" alt="Screenshot 2025-12-01 230735" src="https://github.com/user-attachments/assets/94db0aa4-5741-49d3-b728-ba0f0d715485" />
+
+Moving the characters spine or body, would essentially just cause the character to pick up their leg. Furthermore, when trying move the actual entire body and mesh the character would still not bend their feet. I tried to change the tip of the legs but I still did not find a way to fix the issue. 
+<img width="660" height="173" alt="Screenshot 2025-12-02 103247" src="https://github.com/user-attachments/assets/75012768-36a8-424c-b2ee-bdf998eb5fce" />
+<img width="643" height="152" alt="Screenshot 2025-12-02 103309" src="https://github.com/user-attachments/assets/8e3d60fa-13da-488e-9f03-2fbb482ea86d" />
+
+I tried rebinding all of the feet and the legs which just caused them to be stuck into the overall characters body. Even though this is the final milestone for this project, I am going to still work on procedural animation during the break to fully understand it's capabilities and how it can be used to create an engaging character controller. Majority of my problems were due to limited researching, overscoping and bad pre-planning with tasks.
